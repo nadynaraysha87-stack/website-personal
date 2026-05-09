@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)),(rgba(0, 0, 0, 0.5));
+    height: 50vh;
+    background-size: cover;
+    background-position: center;
+}
+ul{
+    float: right;
+    list-style-type: none;
+    margin-top: 25px;
+}
+ul li{
+    display: inline-block;
+}
+ul li a{
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+    padding: 5px 20px;
+    border: 1px solid;
+    transition: 0.6s;
+    margin: 10px;
+}
+ul li a:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+.logo img{
+    float: left;
+    width: 180px;
+    height: auto;
+}
+.main{
+    max-width: 1200px;
+    margin: auto;
+}
+.title h1{
+    font-family:cursive;
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+}
+.title p{
+    font-family:'Times New Roman', Times, serif;
+    color:rgb(0, 0, 0);
+    font-size: 20px;
+}
+.button{
+    position: absolute;
+    top: 55%;
+    left: 35%;
+    transform: translate(-50%-50%);
+}
+.btn1{
+    border: 1px solid rgb(0, 0, 0);
+    padding: 10px 30px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    transition: 0.6s ease;
+    border-radius: 5px;
+    margin: 10px;
+}
+.btn1:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+.container-sosmed{
+    text-align: center;
+    padding: 50px;
+}
+.sosmed-link{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    color: black;
+}
+.pusat-layar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100hv;
+}
+.gambar-gerak{
+    position: fixed;
+    right: 20px;
+    bottom: 50px;
+    width: 100px;
+    animation: melayang 3s ease-in-out infinite;
+}
+@keyframes melayang{
+    0% { transform: translateY(0px);}
+    50% { transform: translateY(-20px)};
+    100% { transform: translateY(0px)};
+}
+.gif-samping-About{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    width: 30%;
+}
+.button-HOME{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: aquamarine;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.gif-kiri{
+    position: fixed;
+    left: 30px;
+    bottom: 20px;
+    width: 500px;
+    z-index: 1000;
+}
+.gif-kanan{
+    position: fixed;
+    right: 100px;
+    bottom: 20px;
+    width: 400px;
+    z-index: 1000;
+}
+.gambar-gerak{
+    position: fixed;
+    right: 20px;
+    bottom: 50px;
+    width: 100px;
+    animation: melayang 3s ease-in-out infinite;
+}
+@keyframes melayang{
+    0% { transform: translateY(0px);}
+    50% { transform: translateY(-20px)};
+    100% { transform: translateY(0px)};
+}
+.gif-samping-Contact{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    width: 30%;
+}
+.tombol-link{
+    background-color: rgb(182, 121, 240);
+    color: aliceblue;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+}
+img{
+    width: 190px;
+    height: auto;
+    margin-right: 40px;
+}
